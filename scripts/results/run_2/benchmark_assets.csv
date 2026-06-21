@@ -1,0 +1,8 @@
+asset_index,asset,benchmark_capacity
+1,battery,1.00747170700379
+2,ccgt,0.9519482197150193
+3,electrolizer,1.0508585478492316
+4,ocgt,0.0
+5,solar,2.077660176050415
+6,wind,3.4962066051184273
+7,wind_offshore,0.0
