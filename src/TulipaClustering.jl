@@ -11,6 +11,7 @@ using ProgressBars
 using SparseArrays
 using Statistics
 using TOML
+using Random
 
 include("structures.jl")
 include("profiles-table-layout.jl")

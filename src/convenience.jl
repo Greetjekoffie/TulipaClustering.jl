@@ -140,7 +140,23 @@ function cluster!(
             tol,
             weight_fitting_kwargs...,
         )
+
+        if method == :k_medoids_wc
+            n_original_periods = size(clustering_result.weight_matrix, 1)
+            total_weight       = sum(clustering_result.weight_matrix)
+            wc_weight          = 0.10 * total_weight
+            scale_factor       = (total_weight - wc_weight) / total_weight
+
+            clustering_result.weight_matrix .*= scale_factor
+
+            wc_col = spzeros(n_original_periods)
+            wc_col[end] = wc_weight
+            clustering_result.weight_matrix = hcat(clustering_result.weight_matrix, wc_col)
+        end
     end
+
+
+
     write_clustering_result_to_tables(
         connection,
         results_per_group,
