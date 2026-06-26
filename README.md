@@ -50,6 +50,11 @@ If you want to make contributions of any kind, please first that a look into our
   </tbody>
 </table>
 
+
+## TU Delft Research Project (2026)
+
+This repository contains work completed as part of the **Research Project (2026)** at **TU Delft** for the Computer Science and Engineering (CSE) programme.
+
 <!-- markdownlint-restore -->
 <!-- prettier-ignore-end -->
 
